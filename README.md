@@ -1,6 +1,6 @@
 ## Hi, I'm Nadin Gomaa 👋
 
-**Senior Full-Stack Engineer & Team Lead · Technical Delivery · AI SaaS**
+**Senior Full-Stack Engineer & Team Lead · Technical Delivery · AI SaaS**<br>
 Suez, Egypt (UTC+2) · Remote
 
 I build web, mobile and enterprise products from idea to production, and I lead the teams that deliver them. 10+ years of experience, team lead since 2019, working with clients in Egypt, Saudi Arabia, the UAE, Qatar, Turkey, Canada and the US.
