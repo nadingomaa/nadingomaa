@@ -12,6 +12,9 @@ I build web, mobile and enterprise products from idea to production, and I lead 
 - **DevOps:** Docker, Nginx, AWS EC2, Linux, GitHub Actions, Cloudflare
 - **Delivery:** Scrum, task breakdown and estimates, sprint and release planning (Jira, Zoho Projects, Trello, Asana)
 
+### Current role
+**Technical Lead & Delivery Owner at Pianat** ([comply.now](https://comply.now)): I own end-to-end delivery of an AI GRC SaaS platform for banks and companies and run Scrum for a 6–10 person team.
+
 ### Products I built (live)
 | Product | What it is | My part |
 |---|---|---|
