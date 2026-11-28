@@ -21,6 +21,7 @@ I build web, mobile and enterprise products from idea to production, and I lead 
 | [Wfrlee](https://wfrlee.com) | Hourly hotel booking platform, Saudi Arabia | A to Z: web + mobile apps, backend, admin, Docker on AWS |
 | [Abjad Polis](https://abjadpolis.com) | Arabic learning game for kids (for Hyphonics Inc, Canada) | A to Z: city map, mini-games, characters, admin, APIs, server |
 | [Boioot](https://boioot.com) | Real-estate marketplace, Syria | A to Z: listings, search, requests board (Next.js, Arabic RTL) |
+| [R2yak](https://r2yak.com) | Opinion and ratings platform (for Evalurating, Qatar) | Web + mobile apps, admin dashboard, multi-language CMS |
 | [Belal](https://belal.edu.sa) | Arabic learning platform for kids aged 1–7 | Website with all its games + admin panel (Angular) |
 | [Maknoon](https://maknoon.icu) | Live team quiz game | Games and web apps (WebSocket) |
 
