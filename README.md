@@ -1,16 +1,33 @@
-## Hi there 👋
+## Hi, I'm Nadin Gomaa 👋
 
-<!--
-**nadingomaa/nadingomaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Full-Stack Engineer & Team Lead · Technical Delivery · AI SaaS**
+Suez, Egypt (UTC+2) · Remote
 
-Here are some ideas to get you started:
+I build web, mobile and enterprise products from idea to production, and I lead the teams that deliver them. 10+ years of experience, team lead since 2019, working with clients in Egypt, Saudi Arabia, the UAE, Qatar, Turkey, Canada and the US.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- **Full-stack products:** React, Next.js, Angular, Vue.js, Node.js, NestJS, React Native
+- **AI in production:** AI agents, LLM API integration, OCR + AI pipelines; I ship with Claude Code and Cursor
+- **GRC & security:** compliance and audit platforms, fixing penetration-test findings
+- **DevOps:** Docker, Nginx, AWS EC2, Linux, GitHub Actions, Cloudflare
+- **Delivery:** Scrum, task breakdown and estimates, sprint and release planning (Jira, Zoho Projects, Trello, Asana)
+
+### Products I built (live)
+| Product | What it is | My part |
+|---|---|---|
+| [Wfrlee](https://wfrlee.com) | Hourly hotel booking platform, Saudi Arabia | A to Z: web + mobile apps, backend, admin, Docker on AWS |
+| [Abjad Polis](https://abjadpolis.com) | Arabic learning game for kids (for Hyphonics Inc, Canada) | A to Z: city map, mini-games, characters, admin, APIs, server |
+| [Boioot](https://boioot.com) | Real-estate marketplace, Syria | A to Z: listings, search, requests board (Next.js, Arabic RTL) |
+| [Belal](https://belal.edu.sa) | Arabic learning platform for kids aged 1–7 | Website with all its games + admin panel (Angular) |
+| [Maknoon](https://maknoon.icu) | Live team quiz game | Games and web apps (WebSocket) |
+
+Most of my client and company work lives in private repositories.
+
+### Industries
+GRC & compliance · ERP (warehouse, accounting, purchasing) · CRM · LMS & e-learning · clinic management · hospitality · edtech & games · real estate
+
+### Education
+B.Sc. Computers & Control Systems Engineering, Mansoura University · Master ML & AI Diploma, AMIT (grade 99%)
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/nadingomaa) · Nadingomaa4@gmail.com
